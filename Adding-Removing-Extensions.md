@@ -1,7 +1,7 @@
 There are two primary steps to adding an extension to our deployment.
 1. Installing the extension within the `CKAN` docker image.
 2. Adding the extension's plugins to the list of installed plugins in `ckan.ini` (key: `ckan.plugins`). 
-3. Install any extra requirements for the extension.
+3. (rarely) Install any extra requirements for the extension.
 
 
 ## 1. Installing the extension in the `ckan` docker image.
