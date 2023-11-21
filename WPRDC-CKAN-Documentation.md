@@ -1,1 +1,0 @@
-Notes on how to work with our CKAN deployment.
