@@ -4,3 +4,4 @@ This is where we'll keep documentation on how to run our CKAN instance.  While t
 
 # How To's
 * [[Adding or Removing Extensions|Adding-Removing-Extensions]]
+* [[Editing the theme|Editing-the-CKAN-theme]]
